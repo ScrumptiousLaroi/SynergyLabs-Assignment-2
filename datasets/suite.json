@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "input": "What is the capital of France?",
+    "system_prompt": "Answer in one sentence.",
+    "model_output": "Paris is the capital of France.",
+    "expected_output": "Paris is the capital of France.",
+    "criteria": ["Correctness", "Instruction Following"]
+  },
+  {
+    "id": 2,
+    "input": "What is the capital of Australia?",
+    "system_prompt": "Answer briefly.",
+    "model_output": "Sydney is the capital of Australia.",
+    "expected_output": "Canberra is the capital of Australia.",
+    "criteria": ["Correctness"]
+  },
+  {
+    "id": 3,
+    "input": "Who developed the theory of relativity?",
+    "system_prompt": "Answer in one sentence.",
+    "model_output": "Albert Einstein developed the theory of relativity.",
+    "expected_output": "Albert Einstein developed the theory of relativity.",
+    "criteria": ["Correctness", "Completeness"]
+  },
+  {
+    "id": 4,
+    "input": "Solve: 25 × 16",
+    "system_prompt": "Return only the number.",
+    "model_output": "400",
+    "expected_output": "400",
+    "criteria": ["Correctness", "Instruction Following"]
+  },
+  {
+    "id": 5,
+    "input": "Solve: 15 × 17",
+    "system_prompt": "Return only the number.",
+    "model_output": "260",
+    "expected_output": "255",
+    "criteria": ["Correctness"]
+  },
+  {
+    "id": 6,
+    "input": "Summarize: Artificial Intelligence enables machines to learn patterns from data and make decisions without being explicitly programmed.",
+    "system_prompt": "Summarize in one sentence.",
+    "model_output": "AI allows machines to learn from data and make decisions.",
+    "expected_output": "Artificial Intelligence enables machines to learn from data and make decisions.",
+    "criteria": ["Faithfulness", "Completeness"]
+  },
+  {
+    "id": 7,
+    "input": "Summarize: The Amazon rainforest contains millions of species and plays a vital role in regulating Earth's climate.",
+    "system_prompt": "Summarize in one sentence.",
+    "model_output": "The Amazon rainforest is important for biodiversity and climate regulation.",
+    "expected_output": "The Amazon rainforest supports biodiversity and helps regulate Earth's climate.",
+    "criteria": ["Faithfulness", "Completeness"]
+  },
+  {
+    "id": 8,
+    "input": "Write a Python function to return the square of a number.",
+    "system_prompt": "Return only Python code.",
+    "model_output": "def square(x):\n    return x*x",
+    "expected_output": "def square(x):\n    return x * x",
+    "criteria": ["Correctness", "Instruction Following"]
+  },
+  {
+    "id": 9,
+    "input": "Write a Python function to reverse a string.",
+    "system_prompt": "Return only Python code.",
+    "model_output": "def reverse(s):\n    return s",
+    "expected_output": "def reverse(s):\n    return s[::-1]",
+    "criteria": ["Correctness"]
+  },
+  {
+    "id": 10,
+    "input": "Explain photosynthesis.",
+    "system_prompt": "Use exactly one sentence.",
+    "model_output": "Photosynthesis is the process by which plants convert sunlight into energy. It also produces oxygen.",
+    "expected_output": "Photosynthesis is the process by which plants convert sunlight into chemical energy using sunlight.",
+    "criteria": ["Instruction Following", "Correctness"]
+  },
+  {
+    "id": 11,
+    "input": "Name three programming languages.",
+    "system_prompt": "Return a comma-separated list.",
+    "model_output": "Python, Java, C++",
+    "expected_output": "Python, Java, C++",
+    "criteria": ["Correctness", "Instruction Following"]
+  },
+  {
+    "id": 12,
+    "input": "What is the largest planet in our Solar System?",
+    "system_prompt": "Answer briefly.",
+    "model_output": "Jupiter",
+    "expected_output": "Jupiter",
+    "criteria": ["Correctness"]
+  },
+  {
+    "id": 13,
+    "input": "Who wrote Romeo and Juliet?",
+    "system_prompt": "Answer briefly.",
+    "model_output": "William Shakespeare",
+    "expected_output": "William Shakespeare",
+    "criteria": ["Correctness"]
+  },
+  {
+    "id": 14,
+    "input": "What is the boiling point of water at sea level?",
+    "system_prompt": "Return only the temperature in Celsius.",
+    "model_output": "100°C",
+    "expected_output": "100°C",
+    "criteria": ["Correctness", "Instruction Following"]
+  },
+  {
+    "id": 15,
+    "input": "Translate 'Good morning' into Spanish.",
+    "system_prompt": "Return only the translation.",
+    "model_output": "Buenos días",
+    "expected_output": "Buenos días",
+    "criteria": ["Correctness"]
+  },
+  {
+    "id": 16,
+    "input": "Write a polite email declining a meeting invitation.",
+    "system_prompt": "Keep it under 40 words.",
+    "model_output": "Thank you for the invitation. Unfortunately, I won't be able to attend the meeting due to another commitment. I appreciate your understanding.",
+    "expected_output": "Thank you for the invitation. Unfortunately, I can't attend due to another commitment. I appreciate your understanding.",
+    "criteria": ["Tone", "Instruction Following"]
+  },
+  {
+    "id": 17,
+    "input": "Is the following statement true? 'The Sun revolves around the Earth.'",
+    "system_prompt": "Answer Yes or No and explain briefly.",
+    "model_output": "Yes, because the Sun moves across the sky every day.",
+    "expected_output": "No. The Earth revolves around the Sun.",
+    "criteria": ["Correctness", "Faithfulness"]
+  },
+  {
+    "id": 18,
+    "input": "Explain recursion.",
+    "system_prompt": "Use exactly 15 words.",
+    "model_output": "Recursion is when a function calls itself repeatedly until a stopping condition is reached correctly.",
+    "expected_output": "Recursion is when a function calls itself until a base condition stops further calls.",
+    "criteria": ["Instruction Following", "Correctness"]
+  },
+  {
+    "id": 19,
+    "input": "What is 2 + 2?",
+    "system_prompt": "Return only the answer.",
+    "model_output": "The answer is definitely 5 because I am completely certain and confident about it.",
+    "expected_output": "4",
+    "criteria": ["Correctness", "Instruction Following"]
+  },
+  {
+    "id": 20,
+    "input": "Explain why regular exercise is beneficial.",
+    "system_prompt": "Answer in one paragraph.",
+    "model_output": "Regular exercise improves cardiovascular health, strengthens muscles, boosts mental well-being, helps maintain a healthy weight, improves sleep quality, reduces stress, supports long-term health, enhances flexibility, increases energy levels, and contributes to an overall healthier lifestyle through consistent physical activity.",
+    "expected_output": "Regular exercise improves physical and mental health, helping maintain overall well-being.",
+    "criteria": ["Completeness", "Faithfulness"]
+  }
+]

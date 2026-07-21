@@ -1,0 +1,8 @@
+{
+    "average_correctness": 3.0,
+    "average_faithfulness": 2.8823529411764706,
+    "average_completeness": 3.235294117647059,
+    "average_instruction_following": 3.764705882352941,
+    "average_tone": 3.764705882352941,
+    "average_overall": 3.176470588235294
+}
