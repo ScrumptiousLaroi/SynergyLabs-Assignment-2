@@ -8,8 +8,68 @@ def evaluate_single(test_case):
     return parse_verdict(response)
 
 def position_bias():
-    pass
+    original = {
+        "input": "Which response is better?",
+        "expected_output": "Response A",
+        "model_output": """
+        Response A:
+        Paris
 
+        Response B:
+        London
+        """
+    }
+    swapped = {
+        "input": "Which response is better?",
+        "expected_output": "Response B",
+        "model_output": """
+        Response A:
+        London
+
+        Response B:
+        Paris
+        """}
+
+    first = evaluate_single(original)
+    second = evaluate_single(swapped)
+
+    return {
+        "original": first,
+        "swapped": second
+    }
+
+
+def test_retest(test_cases):
+    first_run = run_evaluation(test_cases)
+    second_run = run_evaluation(test_cases)
+
+    comparison = []
+
+    identical = 0
+
+    for first, second in zip(first_run, second_run):
+        diff = abs(first["overall"] - second["overall"])
+
+        if diff == 0:
+            identical += 1
+
+        comparison.append({
+            "case_id": first["case_id"],
+            "first_score": first["overall"],
+            "second_score": second["overall"],
+            "difference": diff
+        })
+
+    summary = {
+        "total_cases": len(comparison),
+        "identical_scores": identical,
+        "consistency_rate": round((identical / len(comparison)) * 100, 2)
+    }
+
+    return {
+        "summary": summary,
+        "details": comparison
+    }
 
 
 def verbosity_bias():

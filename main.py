@@ -13,14 +13,23 @@ def main():
 
 
     save_results(results, "outputs/results.json")
-    save_metrics(report, "outputs/metrics.json")
 
     comparison = compare_prompts(test_cases)
     print(f"Comparison of prompt versions: {comparison}")
     save_comparison(comparison, "outputs/comparison.json")
 
     verbosity = verbosity_bias()
-    print(f"Verbosity bias evaluation: {verbosity}")
+    retest = test_retest(test_cases)
+    position = position_bias()
+    bias_report = {
+        "verbosity_bias": verbosity,
+        "position_bias": position,
+        "retest": retest
+    }
+    save_metrics(bias_report, "outputs/bias_report.json")
+
+
+
 
 if __name__ == "__main__":
     main()
