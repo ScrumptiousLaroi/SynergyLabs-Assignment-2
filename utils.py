@@ -15,7 +15,7 @@ def parse_verdict(response):
     Parse the evaluation response from the AI model.
 
     Args:
-        response (dict): The response from the AI model.
+        response (str): The JSON response from the AI model.
     """
 
     try:
@@ -31,4 +31,8 @@ def save_results(results, filename):
 def save_metrics(metrics, filename):
     with open(filename, 'w') as file:
         json.dump(metrics, file, indent=4)
+
+def save_comparison(comparison, filename):
+    with open(filename, 'w') as file:
+        json.dump(comparison, file, indent=4)
     

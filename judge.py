@@ -1,7 +1,7 @@
 import ollama
 from config import MODEL_NAME
 
-def build_prompt(test_case):
+def build_prompt(test_case, version="v1"):
     """
     Build a prompt for the AI model based on the test case.
 
@@ -36,8 +36,10 @@ def build_prompt(test_case):
             "reason": "short explanation of the evaluation"
         }}
     """
-
-    return prompt
+    if version == "v1":
+        return prompt
+    elif version == "v2":
+        return prompt
 
 def evaluate_prompt(prompt):
     """
