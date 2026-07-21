@@ -1,12 +1,10 @@
 from utils import load_test_suite, save_comparison, save_results, parse_verdict, save_metrics
-from judge import build_prompt, evaluate_prompt
 from evaluator import calculate_metrics, run_evaluation,compare_prompts
 from bias import position_bias, test_retest, verbosity_bias
 
 def main():
     test_cases = load_test_suite("datasets/suite.json")
 
-    print(f"loaded {len(test_cases)} test cases. \n")
 
     results = run_evaluation(test_cases)
     report = calculate_metrics(results)

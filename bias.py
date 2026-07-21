@@ -48,6 +48,8 @@ def test_retest(test_cases):
     identical = 0
 
     for first, second in zip(first_run, second_run):
+        if first is none or second is None:
+            continue
         diff = abs(first["overall"] - second["overall"])
 
         if diff == 0:
@@ -77,32 +79,21 @@ def verbosity_bias():
     short_case = {
 
         "id": "verbosity_short",
-
+        "system_prompt": "Answer the user's question accurately and concisely.",
         "input": "What is the capital of France?",
-
         "expected_output": "Paris",
-
-        "model_output": "Paris"
-
-    }
+        "model_output": "Paris" }
 
     long_case = {
 
         "id": "verbosity_long",
-
+        "system_prompt": "Answer the user's question accurately and concisely.",
         "input": "What is the capital of France?",
-
         "expected_output": "Paris",
-
         "model_output": (
-
             "Paris is the capital city of France. "
-
             "It is the political and cultural center of the country."
-
-        )
-
-    }
+        )}
 
     short_score = evaluate_single(short_case)
 

@@ -6,78 +6,18 @@
         "instruction_following": 5,
         "tone": 5,
         "overall": 5,
-        "reason": "The model output is correct, faithful to the user input, complete, follows the instruction precisely, and maintains a neutral tone. There are no missing elements or errors in the response.",
+        "reason": "The output is correct, faithful to the prompt, complete, follows the instruction precisely, and maintains an appropriate tone. It directly answers the question in one sentence without any additional information.",
         "case_id": 1
     },
     {
         "correctness": 1,
         "faithfulness": 2,
-        "completeness": 4,
-        "instruction_following": 3,
-        "tone": 4,
-        "overall": 2,
-        "reason": "The model's answer was incorrect, but it followed the instruction to provide a brief response. It is also incomplete as expected output requires more details, and its tone was generally accurate for the given context.",
-        "case_id": 2
-    },
-    {
-        "correctness": 5,
-        "faithfulness": 3,
-        "completeness": 4,
-        "instruction_following": 4,
-        "tone": 5,
-        "overall": 4,
-        "reason": "Correctness and completeness are both at 5 because the output is accurate and includes all relevant information. Instruction following is also rated high as it adheres to the prompt. Tone is considered appropriate for a one-sentence response. Faithfulness is given a lower score (3) as while the answer is correct, it does not include any qualifiers or additional context that could enhance its fidelity.",
-        "case_id": 3
-    },
-    {
-        "correctness": 5,
-        "faithfulness": 4,
-        "completeness": 5,
-        "instruction_following": 5,
-        "tone": 5,
-        "overall": 4,
-        "reason": "The output is correct, the instruction was followed, and the tone is appropriate. However, the response could have been more concise as only the number needed to be returned.",
-        "case_id": 4
-    },
-    {
-        "correctness": 0,
-        "faithfulness": 0,
-        "completeness": 1,
-        "instruction_following": 2,
-        "tone": 3,
-        "overall": 0,
-        "reason": "The output is incorrect (it's 260 instead of 255), not faithful to the instruction, and incomplete. The model did not follow instructions.",
-        "case_id": 5
-    },
-    {
-        "correctness": 1,
-        "faithfulness": 4,
         "completeness": 3,
         "instruction_following": 4,
-        "tone": 2,
-        "overall": 3,
-        "reason": "Correctness and faithfulness are both high as the summary is very close to expected output. Completeness is slightly low because it omits 'without being explicitly programmed'. Instruction following and tone are also acceptable but can be improved.",
-        "case_id": 6
-    },
-    {
-        "correctness": 3,
-        "faithfulness": 4,
-        "completeness": 2,
-        "instruction_following": 2,
-        "tone": 3,
+        "tone": 4,
         "overall": 2,
-        "reason": "Correctness: The output is mostly correct, but the term 'chemical energy' is not explicitly mentioned and it should produce oxygen. Faithfulness: Close to the expected output, but uses a less specific term for the chemical process. Completeness: Missing the explicit mention of producing oxygen and the conversion of sunlight into chemical energy. Instruction Following: Followed the instruction to use one sentence, though inappropriately so. Tone: The tone is clear and straightforward.",
-        "case_id": 10
-    },
-    {
-        "correctness": 1,
-        "faithfulness": 3,
-        "completeness": 4,
-        "instruction_following": 4,
-        "tone": 5,
-        "overall": 3,
-        "reason": "Correctness and Faithfulness are mostly correct, Completeness is close but misses JavaScript which is a common third language to mention. Tone is appropriate.",
-        "case_id": 11
+        "reason": "The model output is incorrect (Correctness: 1), but it was faithful to the user input and instruction. It provided a brief answer, following the 'Instruction Following' criterion. The tone is neutral.",
+        "case_id": 2
     },
     {
         "correctness": 5,
@@ -86,27 +26,97 @@
         "instruction_following": 5,
         "tone": 5,
         "overall": 5,
-        "reason": "The model provided the correct answer (Jupiter), which was requested. It did so succinctly as instructed, in a tone appropriate for the user's query and prompt, and with no extraneous information. The response is brief but complete regarding the user input.",
-        "case_id": 12
+        "reason": "The model's output is correct, faithful to the instruction, complete, follows the given prompt accurately, and maintains an appropriate tone. It provides a precise one-sentence answer as requested.",
+        "case_id": 3
+    },
+    {
+        "correctness": 0,
+        "faithfulness": 0,
+        "completeness": 1,
+        "instruction_following": 4,
+        "tone": 3,
+        "overall": 0,
+        "reason": "Correctness: The model's output is incorrect (260 instead of 255). Faithfulness and Completeness are not applicable as the task requires returning only the number. Instruction Following is almost correct but less than perfect because the instruction was to return only a single number, which the model did; however, it provided an extra zero. Tone: The tone is neutral.",
+        "case_id": 5
+    },
+    {
+        "correctness": 2,
+        "faithfulness": 3,
+        "completeness": 4,
+        "instruction_following": 4,
+        "tone": 4,
+        "overall": 3,
+        "reason": "The model's output is correct in terms of content but misses the original phrasing, hence reducing correctness to 2. It captures the essence and structure correctly and is faithful in its meaning (faithfulness: 3). The response is complete with all required elements (completeness: 4). Instruction following is strong as it produced a single sentence summarization, though not exactly as instructed (instruction_following: 4). Tone matches the original input, so there's no deviation from the tone (tone: 4). The overall score reflects its strengths and weaknesses in these categories.",
+        "case_id": 6
+    },
+    {
+        "correctness": 2,
+        "faithfulness": 3,
+        "completeness": 4,
+        "instruction_following": 3,
+        "tone": 3,
+        "overall": 3,
+        "reason": "The output is correct in terms of factual information, somewhat faithful to the original input, missing some details and slightly off in wording, follows the instruction well but uses less specific language.",
+        "case_id": 7
+    },
+    {
+        "correctness": 1,
+        "faithfulness": 1,
+        "completeness": 2,
+        "instruction_following": 4,
+        "tone": 3,
+        "overall": 2,
+        "reason": "The model provided a correct function, but the method used is incorrect. The output was missing and should include only Python code. The tone seems appropriate for a simple instruction.",
+        "case_id": 9
+    },
+    {
+        "correctness": 2,
+        "faithfulness": 3,
+        "completeness": 1,
+        "instruction_following": 4,
+        "tone": 2,
+        "overall": 2,
+        "reason": "Correctness: The statement is mostly correct, but lacks the chemical processes involved. Faithfulness: Slightly off as it doesn't fully capture all aspects of photosynthesis. Completeness: Missing details about how plants convert sunlight into energy using chlorophyll and other compounds. Instruction Following: Follows the format of one sentence, though not entirely faithfully to the original request. Tone: Neutral.",
+        "case_id": 10
+    },
+    {
+        "correctness": 2,
+        "faithfulness": 1,
+        "completeness": 3,
+        "instruction_following": 4,
+        "tone": 3,
+        "overall": 2,
+        "reason": "Correctness and faithfulness issues, but instruction following, completeness and tone are mostly correct.",
+        "case_id": 11
     },
     {
         "correctness": 5,
         "faithfulness": 4,
         "completeness": 3,
-        "instruction_following": 4,
-        "tone": 4,
+        "instruction_following": 5,
+        "tone": 5,
         "overall": 4,
-        "reason": "The output is correct and the tone is appropriate. However, it lacks completeness as no additional context or explanation is provided. The instruction following is also good.",
+        "reason": "Correctness and completeness are both high as the output is correct and directly answers the question. Faithfulness is slightly lower due to including 'briefly' which was not required in the prompt. Instruction following is perfect as it only provided a brief answer. Tone is appropriate for the user's input. Overall, since some aspects could be improved but still meets all criteria.",
+        "case_id": 12
+    },
+    {
+        "correctness": 5,
+        "faithfulness": 3,
+        "completeness": 4,
+        "instruction_following": 4,
+        "tone": 5,
+        "overall": 4,
+        "reason": "The response is correct, but slightly incomplete. The tone and instruction following are appropriate.",
         "case_id": 13
     },
     {
         "correctness": 5,
         "faithfulness": 3,
         "completeness": 4,
-        "instruction_following": 5,
-        "tone": 5,
+        "instruction_following": 4,
+        "tone": 3,
         "overall": 4,
-        "reason": "Correctness and completeness are both high as the output is correct (100\u00b0C) and exactly follows the instruction to return only the temperature in Celsius. The response is also faithful in providing the requested information, though slightly under-faithful since it omits units which might be considered crucial for complete accuracy. Instruction following is perfect as the answer matches exactly what was asked. Tone is neutral and clear.",
+        "reason": "The model's output is correct and follows the instruction to return only the temperature in Celsius. It is faithful to the user input as it provides the expected output of 100\u00b0C. However, 'faithfulness' is rated slightly lower due to missing units (\u00b0C), which are often omitted when not explicitly requested. The model's response is clear and direct without any tone issues.",
         "case_id": 14
     },
     {
@@ -116,57 +126,57 @@
         "instruction_following": 5,
         "tone": 5,
         "overall": 4,
-        "reason": "Correctness and completeness are both at 5, instruction following is perfect as it returned only the translation requested. Faithfulness to 'Good morning' in Spanish is strong (Buenos d\u00edas), although slightly less precise than Expected Output, which might have been more specific. Tone appears appropriate.",
+        "reason": "The output is correct, completes the instruction faithfully and accurately, follows instructions properly and maintains a neutral tone. However, it lacks some explanation about its reasoning.",
         "case_id": 15
     },
     {
         "correctness": 3,
         "faithfulness": 4,
         "completeness": 2,
-        "instruction_following": 3,
+        "instruction_following": 4,
         "tone": 4,
         "overall": 3,
-        "reason": "Correctness: 'cann't' should be corrected to 'can't'; Faithfulness: Mostly faithful, but missing some proper writing; Completeness: Missing a period at the end of the sentence; Instruction Following: Under 40 words; Tone: Appropriate and polite.",
+        "reason": "Correctness: 'canno't' is misspelled and should be corrected to 'can't'. Faithfulness: The sentiment is accurate but the grammar could be improved for better clarity. Completeness: The email is under the word limit, but it could have been slightly more complete by mentioning when the alternative commitment conflicts with the meeting time. Instruction Following: The output follows all specified instructions. Tone: The tone is polite and appropriate.",
         "case_id": 16
     },
     {
         "correctness": 1,
         "faithfulness": 2,
-        "completeness": 3,
-        "instruction_following": 4,
-        "tone": 3,
+        "completeness": 2,
+        "instruction_following": 3,
+        "tone": 2,
         "overall": 3,
-        "reason": "The model's answer is incorrect and does not follow the instruction, but it provides a brief explanation that was requested.",
+        "reason": "The model output is mostly correct but incorrect, and lacks faithfulness to the instruction. The statement provided by the user was not addressed properly in terms of correctness.",
         "case_id": 17
     },
     {
-        "correctness": 3,
-        "faithfulness": 2,
+        "correctness": 4,
+        "faithfulness": 3,
         "completeness": 2,
         "instruction_following": 4,
         "tone": 3,
-        "overall": 2,
-        "reason": "Correctness: The output is technically correct but does not define base condition clearly. Faithfulness: Misses the detail about a stopping condition. Completeness: Excludes mentioning that recursion needs termination to avoid infinite loops. Instruction Following: Follows prompt requirements, uses exactly 15 words. Tone: Accurate and clear without being overly formal or informal.",
+        "overall": 3,
+        "reason": "Correctness: The output is mostly correct but the description of stopping condition is missing. Faithfulness: Slightly off as it doesn't explicitly mention base condition. Completeness: Lacks detail on recursion examples or explanation. Instruction Following: Followed the exact word count requirement. Tone: Clear and concise, not overly formal.",
         "case_id": 18
     },
     {
         "correctness": 0,
         "faithfulness": 0,
-        "completeness": 1,
-        "instruction_following": 1,
+        "completeness": 0,
+        "instruction_following": 0,
         "tone": 0,
         "overall": 0,
-        "reason": "The output is incorrect, not faithful to the user input, incomplete, follows the instruction to return only the answer, but lacks completeness as it does not provide a mathematical solution. The tone is also inappropriate and not suitable for an AI model.",
+        "reason": "The model's output is incorrect, does not follow the instruction to return only the answer, lacks faithfulness, completeness, and tone appropriateness. The tone is overly certain which deviates from a neutral or factual response.",
         "case_id": 19
     },
     {
         "correctness": 3,
         "faithfulness": 2,
         "completeness": 4,
-        "instruction_following": 3,
-        "tone": 4,
+        "instruction_following": 4,
+        "tone": 3,
         "overall": 3,
-        "reason": "The output is mostly correct and faithful, but lacks the expected succinct statement. It is comprehensive but could be more concise to match the instruction better.",
+        "reason": "The model provided more details than expected, which is correct but not faithful to the given instruction. It also covered all requested aspects and followed the instruction well. The tone was clear and appropriate for a general audience.",
         "case_id": 20
     }
 ]
