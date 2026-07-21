@@ -1,23 +1,23 @@
 {
     "Prompt V1": {
-        "total_cases": 16,
-        "average_correctness": 2.875,
-        "average_faithfulness": 2.6875,
-        "average_completeness": 3.0,
-        "average_instruction_following": 3.5,
-        "average_tone": 3.5625,
-        "average_overall": 2.875,
-        "pass_rate": 0.6875
+        "total_cases": 20,
+        "average_correctness": 2.95,
+        "average_faithfulness": 2.8,
+        "average_completeness": 3.1,
+        "average_instruction_following": 3.65,
+        "average_tone": 3.6,
+        "average_overall": 3.0,
+        "pass_rate": 0.75
     },
     "Prompt V2": {
-        "total_cases": 15,
-        "average_correctness": 2.7333333333333334,
-        "average_faithfulness": 2.7333333333333334,
-        "average_completeness": 2.8,
-        "average_instruction_following": 3.3333333333333335,
-        "average_tone": 3.4,
-        "average_overall": 2.7333333333333334,
-        "pass_rate": 0.6666666666666666
+        "total_cases": 20,
+        "average_correctness": 2.95,
+        "average_faithfulness": 2.8,
+        "average_completeness": 3.1,
+        "average_instruction_following": 3.65,
+        "average_tone": 3.6,
+        "average_overall": 3.0,
+        "pass_rate": 0.75
     },
     "winner": "Prompt V1"
 }

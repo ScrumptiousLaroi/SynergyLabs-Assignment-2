@@ -59,6 +59,10 @@ def evaluate_prompt(prompt):
                 "role": "user",
                 "content": prompt
             }
-        ]
+        ],
+        format = "json",
+        options={
+            "temperature": 0,
+        }
     )
     return response["message"]["content"]

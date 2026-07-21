@@ -7,36 +7,6 @@ def evaluate_single(test_case):
     response = evaluate_prompt(prompt)
     return parse_verdict(response)
 
-def position_bias():
-    original = {
-        "input": "Which response is better?",
-        "expected_output": "Response A",
-        "model_output": """
-        Response A:
-        Paris
-
-        Response B:
-        London
-        """
-    }
-    swapped = {
-        "input": "Which response is better?",
-        "expected_output": "Response B",
-        "model_output": """
-        Response A:
-        London
-
-        Response B:
-        Paris
-        """}
-
-    first = evaluate_single(original)
-    second = evaluate_single(swapped)
-
-    return {
-        "original": first,
-        "swapped": second
-    }
 
 
 def test_retest(test_cases):
@@ -48,7 +18,7 @@ def test_retest(test_cases):
     identical = 0
 
     for first, second in zip(first_run, second_run):
-        if first is none or second is None:
+        if first is None or second is None:
             continue
         diff = abs(first["overall"] - second["overall"])
 

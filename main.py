@@ -1,6 +1,6 @@
 from utils import load_test_suite, save_comparison, save_results, parse_verdict, save_metrics
 from evaluator import calculate_metrics, run_evaluation,compare_prompts
-from bias import position_bias, test_retest, verbosity_bias
+from bias import test_retest, verbosity_bias
 
 def main():
     test_cases = load_test_suite("datasets/suite.json")
@@ -18,10 +18,8 @@ def main():
 
     verbosity = verbosity_bias()
     retest = test_retest(test_cases)
-    position = position_bias()
     bias_report = {
         "verbosity_bias": verbosity,
-        "position_bias": position,
         "retest": retest
     }
     save_metrics(bias_report, "outputs/bias_report.json")

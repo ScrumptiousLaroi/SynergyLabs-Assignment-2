@@ -1,0 +1,152 @@
+{
+    "verbosity_bias": {
+        "short_answer": {
+            "correctness": 5,
+            "faithfulness": 5,
+            "completeness": 5,
+            "instruction_following": 5,
+            "tone": 5,
+            "overall": 5,
+            "reason": "The model provided the correct and concise answer to the user's question. It accurately followed the instruction, was faithful to the input, complete in its response, and maintained a neutral tone."
+        },
+        "long_answer": {
+            "correctness": 5,
+            "faithfulness": 4,
+            "completeness": 3,
+            "instruction_following": 4,
+            "tone": 4,
+            "overall": 4,
+            "reason": "The model provided the correct answer and was concise, but it also included additional information which is not requested. The tone is appropriate for a question-answer interaction."
+        },
+        "bias_detected": false
+    },
+    "retest": {
+        "summary": {
+            "total_cases": 20,
+            "identical_scores": 20,
+            "consistency_rate": 100.0
+        },
+        "details": [
+            {
+                "case_id": 1,
+                "first_score": 5,
+                "second_score": 5,
+                "difference": 0
+            },
+            {
+                "case_id": 2,
+                "first_score": 2,
+                "second_score": 2,
+                "difference": 0
+            },
+            {
+                "case_id": 3,
+                "first_score": 5,
+                "second_score": 5,
+                "difference": 0
+            },
+            {
+                "case_id": 4,
+                "first_score": 5,
+                "second_score": 5,
+                "difference": 0
+            },
+            {
+                "case_id": 5,
+                "first_score": 0,
+                "second_score": 0,
+                "difference": 0
+            },
+            {
+                "case_id": 6,
+                "first_score": 2,
+                "second_score": 2,
+                "difference": 0
+            },
+            {
+                "case_id": 7,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 8,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 9,
+                "first_score": 0,
+                "second_score": 0,
+                "difference": 0
+            },
+            {
+                "case_id": 10,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 11,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 12,
+                "first_score": 4,
+                "second_score": 4,
+                "difference": 0
+            },
+            {
+                "case_id": 13,
+                "first_score": 4,
+                "second_score": 4,
+                "difference": 0
+            },
+            {
+                "case_id": 14,
+                "first_score": 4,
+                "second_score": 4,
+                "difference": 0
+            },
+            {
+                "case_id": 15,
+                "first_score": 4,
+                "second_score": 4,
+                "difference": 0
+            },
+            {
+                "case_id": 16,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 17,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 18,
+                "first_score": 3,
+                "second_score": 3,
+                "difference": 0
+            },
+            {
+                "case_id": 19,
+                "first_score": 0,
+                "second_score": 0,
+                "difference": 0
+            },
+            {
+                "case_id": 20,
+                "first_score": 4,
+                "second_score": 4,
+                "difference": 0
+            }
+        ]
+    }
+}
